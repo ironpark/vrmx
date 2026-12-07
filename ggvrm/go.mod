@@ -4,8 +4,8 @@ go 1.27.0
 
 require (
 	github.com/ironpark/ggfx v0.5.0
-	github.com/ironpark/ggui v0.19.2
-	github.com/ironpark/vrmx v0.0.0
+	github.com/ironpark/ggui v0.19.3
+	github.com/ironpark/vrmx v0.1.0
 	golang.org/x/image v0.46.0
 )
 
@@ -20,5 +20,3 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
 )
-
-replace github.com/ironpark/vrmx => ..
